@@ -115,7 +115,17 @@ hr.rule {
   font-family: var(--serif);
   font-size: 40px;
   line-height: 1.15;
-  margin: 0 0 6px;
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  position: relative;
+}
+.hero h1::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 120px; height: 3px;
+  background: var(--teal);
+  border-radius: 2px;
 }
 
 .hero .role {
