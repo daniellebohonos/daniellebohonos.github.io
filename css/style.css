@@ -344,6 +344,8 @@ ol.questions li::before {
   .page-title::after { width: 120px; }
   .project-hero { padding: 28px 22px; margin-top: 28px; }
   .project-hero h1 { font-size: 26px; }
+  .links { flex-wrap: nowrap; gap: 5px; }
+  .links li a { font-size: 12px; padding: 3px 8px; white-space: nowrap; }
   .facts { grid-template-columns: 1fr; }
 }
 
