@@ -349,7 +349,7 @@ ol.questions li::before {
 .eyebrow-simple {
   text-transform: uppercase;
   letter-spacing: 2px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--teal-dark);
   margin: 0 0 6px;
