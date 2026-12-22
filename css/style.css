@@ -182,7 +182,7 @@ h2.head::after {
 }
 h2.head .accent { color: var(--purple); }
 
-.lead { font-size: 17px; }
+.lead { font-size: inherit; }
 
 a { color: var(--teal-dark); }
 a:hover { color: var(--purple); }
