@@ -113,7 +113,7 @@ hr.rule {
 
 .hero h1 {
   font-family: var(--serif);
-  font-size: 40px;
+  font-size: 44px;
   line-height: 1.15;
   margin: 0 0 14px;
   padding-bottom: 12px;
@@ -130,11 +130,12 @@ hr.rule {
 
 .hero .role {
   color: var(--muted);
-  font-size: 19px;
+  font-size: 21px;
   margin: 0 0 10px;
 }
 
-.hero .affil { color: var(--muted); font-size: 18px; margin: 0 0 16px; }
+.hero .affil { color: var(--muted); font-size: 20px; margin: 0 0 16px; }
+.hero .affil span { display: block; }
 
 /* profile links row (CV, Scholar, etc.) */
 .links {
