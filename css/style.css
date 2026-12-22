@@ -338,6 +338,8 @@ ol.questions li::before {
   .hero .role { font-size: 18px; }
   .hero .affil { font-size: 16px; }
   .nav .brand { margin-right: 0; width: 100%; margin-bottom: 6px; }
+  .nav { gap: 6px 11px; }
+  .nav a.navlink { font-size: 12px; }
   h2.head { font-size: 24px; }
   .page-title { font-size: 28px; }
   .head.page-head { font-size: 28px; }
