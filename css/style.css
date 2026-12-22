@@ -384,23 +384,27 @@ ol.questions li::before {
   border-radius: 10px;
   overflow: hidden;
   background-size: cover;
-  background-position: center 42%;
+  background-position: center 52%;
   position: relative;
+  display: flex;
 }
 .study-banner::before {
   content: "";
   position: absolute; inset: 0;
-  background: linear-gradient(to right, rgba(255,255,255,.93) 0%, rgba(255,255,255,.74) 48%, rgba(255,255,255,.42) 100%);
+  background: linear-gradient(to top, rgba(7,52,57,.94) 0%, rgba(7,52,57,.55) 38%, rgba(7,52,57,.15) 72%, rgba(7,52,57,.05) 100%);
 }
 .study-banner-inner {
   position: relative;
-  padding: 52px 40px;
-  min-height: 240px;
+  width: 100%;
+  padding: 40px;
+  min-height: 300px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
 }
-.study-banner .page-title { margin-bottom: 14px; }
+.study-banner .page-title { color: #fff; margin-bottom: 14px; }
+.study-banner .page-title::after { background: #fff; }
+.study-banner .eyebrow-simple { color: rgba(255,255,255,.9); margin: 0; }
 @media (max-width: 640px) {
-  .study-banner-inner { padding: 32px 22px; min-height: 180px; }
+  .study-banner-inner { padding: 26px 22px; min-height: 220px; }
 }
