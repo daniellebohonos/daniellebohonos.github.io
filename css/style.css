@@ -170,6 +170,7 @@ h2.head {
   padding-bottom: 10px;
   position: relative;
 }
+h2.head.page-head { font-size: 36px; }
 h2.head::after {
   content: "";
   position: absolute;
